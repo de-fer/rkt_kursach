@@ -1,0 +1,11 @@
+#import "@preview/modern-g7-32:0.2.0": gost, appendixes
+
+// Титульник
+#show: gost.with(
+  hide-title: true,
+)
+// #[
+//  #set page(margin: 0mm)
+//  #image("assets/title.pdf")
+// ]
+
