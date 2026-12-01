@@ -10,3 +10,4 @@
 // ]
 
 #include "sections/soderzhanie.typ"
+#include "sections/sokrashenia.typ"
