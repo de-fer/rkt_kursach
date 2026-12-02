@@ -12,3 +12,4 @@
 #include "sections/soderzhanie.typ"
 #include "sections/sokrashenia.typ"
 #include "sections/введение.typ"
+#include "sections/список_литературы.typ"
