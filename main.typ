@@ -12,4 +12,6 @@
 #include "sections/soderzhanie.typ"
 #include "sections/sokrashenia.typ"
 #include "sections/введение.typ"
+#include "sections/общие_сведения_о_космическом_аппарате/lable.typ"
+#include "sections/конструктивно_компоновочный_анализ/lable.typ"
 #include "sections/список_литературы.typ"
