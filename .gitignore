@@ -1,3 +1,4 @@
 */.~lock.*
 *.lua.old
-/assets/kompas/~$*.a3~
+/assets/kompas/~$*
+/assets/kompas/*.bak
