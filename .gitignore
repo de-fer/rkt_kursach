@@ -2,4 +2,5 @@
 *.lua.old
 /assets/kompas/~$*
 /assets/kompas/*.bak
+/assets/kompas/*/*.bak
 /assets/фотографии луны тк яндекс диск меняет ссылки
